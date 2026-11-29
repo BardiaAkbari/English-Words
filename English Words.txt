@@ -872,13 +872,13 @@ shelter -> a place giving temporary protection from bad weather or danger.
 
 hive -> a shelter constructed for housing a colony of honeybees; beehive.
 
-propriety -> conformity to established standards of good or proper behavior or manners.
+propriety -> conformity to conventionally accepted standards of behavior or morals.
+
+decent -> conforming with generally accepted standards of respectable or moral behavior. / conforming to the recognized standard of propriety, good taste, modesty, etc., as in behavior or speech.
 
 decency -> the state or quality of being decent.
 
-modesty -> simplicity; moderation / regard for decency of behavior, speech, dress, etc.
-
-decent -> conforming to the recognized standard of propriety, good taste, modesty, etc., as in behavior or speech
+modesty -> the quality or state of being unassuming in the estimation of one's abilities. / simplicity; moderation. / regard for decency of behavior, speech, dress, etc.
 
 spark -> anything that activates or stimulates; inspiration or catalyst.
 
@@ -5953,4 +5953,14 @@ assume -> suppose to be the case, without proof. / take or begin to have (power 
 creep into -> gradually begin to appear or become noticeable in something.
 
 a call to arms -> an urgent appeal for people to take action.
+
+be incorporated into -> be included as an essential part of something.
+
+adipose -> (especially of body tissue) used for the storage of fat.
+
+osteoporosis -> a medical condition in which bones become weak and more likely to break.
+
+bedridden -> confined to bed by sickness or old age.
+
+dislodge -> force something out of its original position.
 
