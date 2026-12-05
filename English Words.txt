@@ -316,7 +316,7 @@ withdraw -> remove or take away (something) from a particular place or position.
 
 withdrawal -> the action of withdrawing something.
 
-retreat -> the forced or strategic withdrawal of an army or an armed force before an enemy, or the withdrawing of a naval force from action
+retreat -> (of an army) withdraw from enemy forces as a result of their superior power or after a defeat.
 
 shrink -> to draw back, as in retreat or avoidance
  
@@ -844,9 +844,11 @@ stepwise -> in a steplike arrangement
 
 refinement -> fineness or elegance of feeling, taste, manners, language, etc.
 
-constituent -> serving to compose or make up a thing; component
+constituent -> being a part of a whole.
 
-decompose -> to separate or resolve into constituent parts or elements; disintegrate
+disintegrate -> break up into small parts as the result of impact or decay.
+
+decompose -> (with reference to a dead body or other organic matter) make or become rotten; decay or cause to decay. / to separate or resolve into constituent parts or elements; disintegrate.
 
 cease -> bring or come to an end.
 
@@ -1020,7 +1022,7 @@ discreet -> careful, reasonable.
 
 sagacious -> having or showing acute mental discernment and keen practical sense; shrewd.
 
-distaste -> mild dislike or aversion.
+distaste -> mild dislike or aversion. / a feeling of dislike or disgust towards something.
 
 objectionable -> arousing distaste or opposition; unpleasant or offensive.
 
@@ -2303,6 +2305,8 @@ swirl -> move in a twisting or spiraling pattern
 
 flurries -> a small swirling mass of something, especially snow or leaves, moved by sudden gusts of wind.
 
+amend -> make minor changes to (a text, piece of legislation, etc.) in order to make it fairer or more accurate, or to reflect changing circumstances.
+
 amendment -> a minor change or addition designed to improve a text, piece of legislation, etc.
 
 unification -> the process of being united or made into a whole.
@@ -3236,6 +3240,8 @@ grasp -> seize and hold firmly.
 grip -> take and keep a firm hold of; grasp tightly.
 
 pinch -> grip (something, typically someone's flesh) tightly and sharply between finger and thumb.
+
+swell -> (especially of a part of the body) become larger or rounder in size, typically as a result of an accumulation of fluid.
 
 distend -> swell or cause to swell by pressure from inside.
 
@@ -5964,3 +5970,50 @@ bedridden -> confined to bed by sickness or old age.
 
 dislodge -> force something out of its original position.
 
+humility -> the quality of having a modest view of one's value or importance.
+
+ardent -> very enthusiastic or passionate.Gradually disappear or become less noticeable
+
+attic -> a space or room inside or partly inside the roof of a building.
+
+parcel -> an object or collection of objects wrapped in paper in order to be carried or sent by post.
+
+enigmatic -> mysterious and difficult to understand or explain.
+
+scour -> clean or brighten the surface of (something) by rubbing it hard, typically with an abrasive or detergent.
+
+stylize -> depict or treat in a mannered and non-realistic style.
+
+fade way -> gradually disappear or become less noticeable.
+
+peril -> serious and immediate danger.
+
+panache -> flamboyant confidence of style or manner.
+
+enthralling -> capturing and holding one's attention; fascinating.
+
+plea -> a request made in an urgent and emotional manner.
+
+symbiotic -> involving two different organisms living together in a relationship that affects both.
+
+unravel -> gradually discover or explain something complicated.
+
+luminescent -> producing light without becoming extremely hot.
+
+servile -> having or showing an excessive willingness to serve or please others.
+
+serendipitous -> occurring or discovered by chance in a happy or beneficial way.
+
+carat -> a measure of the purity of gold, pure gold being 24 carats.
+
+renewal -> an instance of resuming something after an interruption.
+
+enamor -> be filled with love for.
+
+no go -> impossible, hopeless, or forbidden.
+
+imbue -> inspire or permeate with (a feeling or quality).
+
+agronomist -> an expert in the science of soil management and crop production.
+
+brisk -> active and energetic.
