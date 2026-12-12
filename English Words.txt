@@ -510,6 +510,8 @@ accumulate -> to gather or collect, often in gradual degrees; heap up
 
 successive -> following one another or following others.
 
+acquisition -> the process of gaining or developing a skill, ability or knowledge.
+
 accumulation -> the acquisition or gradual gathering of something.
 
 cumulative -> increasing or growing by accumulation or successive additions
@@ -1844,6 +1846,8 @@ anecdote -> a short amusing or interesting story about a real incident or person
 
 depict -> represent by a drawing, painting, or other art form.
 
+emphatic -> expressing something forcibly and clearly.
+
 affirm -> state emphatically or publicly.
 
 proclaim -> announce officially or publicly.
@@ -2625,7 +2629,7 @@ tariff -> a tax or duty to be paid on a particular class of imports or exports.
 
 efficacy -> the ability to produce a desired or intended result.
 
-culmination -> the highest or climactic point of something, especially as attained after a long time.
+culmination -> the highest or climactic point of something, especially as attained after a long time. / the final result or achievement of a long process or series of events.
 
 pinnacle -> the most successful point; the culmination.
 
@@ -4486,6 +4490,8 @@ livestock -> farm animals regarded as an asset.
 
 wisp -> a small thin or twisted bunch, piece, or amount of something.
 
+repress -> subdue (someone or something) by force.
+
 catharsis -> the process of releasing, and thereby providing relief from, strong or repressed emotions.
 
 cathartic -> providing psychological relief through the open expression of strong emotions; causing catharsis.
@@ -4896,7 +4902,9 @@ conurbation -> an extended urban area, typically consisting of several towns mer
 
 hallmark -> a mark stamped on articles of gold, silver, or platinum in Britain, certifying their standard of purity.
 
-elude ->evade or escape from (a danger, enemy, or pursuer), typically in a skillful or cunning way.
+evade -> escape or avoid (someone or something), especially by guile or trickery.
+
+elude -> evade or escape from (a danger, enemy, or pursuer), typically in a skillful or cunning way.
 
 notional -> existing only in theory or as a suggestion or idea.
 
@@ -6017,3 +6025,85 @@ imbue -> inspire or permeate with (a feeling or quality).
 agronomist -> an expert in the science of soil management and crop production.
 
 brisk -> active and energetic.
+
+howl at the moon -> to waste your time and energy trying to do something which is impossible or trying to get something which you cannot have.
+
+on the fence -> not able to decide something.
+
+break sweat -> exert oneself physically.
+
+disproportionate -> too large or too small in comparison with something else.
+
+suffice -> be enough or adequate.
+
+blast off -> (of a rocket or spacecraft) take off from a launching site.
+
+inert -> lacking the ability or strength to move.
+
+parapet -> a low protective wall along the edge of a roof, bridge, or balcony.
+
+instigate -> to cause something to happen or start something, especially an action, process or series of events.
+
+geological -> relating to the study of the earth's physical structure and substance.
+
+affective -> relating to emotions, feelings and attitudes.
+
+analogical -> based on comparing similarities between different things.
+
+atrophy -> the gradual weakening or deterioration of a skill, ability or body part through lack of use
+
+bear something out -> confirm that something is true or support an argument.
+
+grasp complexity -> understand something complicated or difficult.
+
+bombardment -> a continuous attack with bombs, shells, or other missiles.
+
+retreat to something -> withdraw to something familiar or comfortable.
+
+use it or lose it -> an ability weakens if it is not regularly practiced.
+
+imply -> suggest something indirectly without explicitly stating it.
+
+infer -> reach a conclusion based on what has been said or written.
+
+outlandish -> very unusual, unreasonable or difficult to believe.
+
+polarize -> divide people into groups with strongly opposing opinions.
+
+sceptic -> someone who tends to doubt or question something.
+
+confirmation bias -> the tendency to favor information that supports existing beliefs.
+
+coincide with someone's opinion -> be consistent with what someone already believes.
+
+stick to one's own expertise -> continue relying on one's own knowledge and experience.
+
+run deep -> be strongly rooted in someone's feelings or beliefs.
+
+resounding -> unmistakable; emphatic.
+
+fugitive -> a person who has escaped from captivity or is in hiding.
+
+preposterous -> contrary to reason or common sense; utterly absurd or ridiculous.
+
+appall -> greatly dismay or horrify.
+
+courtier -> a person who attends a royal court as a companion or adviser to the king or queen.
+
+wit -> mental sharpness and inventiveness; keen intelligence.
+
+account -> a report or description of an event or experience.
+
+emblematic -> serving as a symbol of a particular quality or concept; symbolic.
+
+fortress -> a military stronghold, especially a strongly fortified town.
+
+inaugurate -> begin or introduce (a system, policy, or period).
+
+metropolitan -> relating to a large city and its surrounding areas.
+
+objector -> someone who opposes or disagrees with a proposal.
+
+youngster -> a child, young person, or young animal.
+
+lapse -> a brief or temporary failure of concentration, memory, or judgement.
