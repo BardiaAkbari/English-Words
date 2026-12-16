@@ -162,6 +162,8 @@ dull -> boring, dim, dumb, simple, slow.
 
 intellect -> the faculty of reasoning and understanding objectively, especially with regard to abstract matters.
 
+vigilant -> keeping careful watch for possible danger or difficulties.
+
 alert -> quick to notice any unusual and potentially dangerous or difficult circumstances; vigilant.
 
 obtuse -> not quick or alert in perception, feeling, or intellect; not sensitive or observant; dull
@@ -250,7 +252,7 @@ inconsequential -> of little or no importance; insignificant; trivial.
 
 liable -> responsible by law; legally answerable.
 
-embed -> to fix into a surrounding mass.
+embed -> fix (an object) firmly and deeply in a surrounding mass.
 
 sole -> being the only one of the kind. / one and only.
 
@@ -2025,6 +2027,8 @@ provocative -> causing anger or another strong reaction, especially deliberately
 
 praise -> express warm approval or admiration of.
 
+applaud -> express approval, either literally by clapping or figuratively.
+
 applause -> approval or praise expressed by clapping.
 
 reliant -> dependent on someone or something.
@@ -2521,7 +2525,7 @@ groundwork -> preliminary or basic work.
 
 recollect -> remember (something); call to mind.
 
-reminiscing -> indulge in enjoyable recollection of past events.
+recollection -> a memory of something that happened in the past
 
 aesthetic -> concerned with beauty or the appreciation of beauty.
 
@@ -2917,7 +2921,7 @@ alibi -> a claim or piece of evidence that one was elsewhere when an act, especi
 
 ancillary -> providing necessary support to the primary activities or operation of an organization, institution, industry, or system.
 
-cater -> provide.
+cater -> provide. / provide people with food and drink at a social event or other gathering.
 
 bog -> wet muddy ground too soft to support a heavy body.
 
@@ -3699,7 +3703,7 @@ archaic -> very old or old-fashioned.
 
 compartment -> a separate section of a structure or container in which certain items can be kept separate from others.
 
-stall -> To delay or stop progress intentionally. / A small enclosed area or compartment.
+stall -> To delay or stop progress intentionally. / a small enclosed area or compartment.
 
 swarm -> a large or dense group of insects, especially flying ones.
 
@@ -4872,6 +4876,8 @@ leaflet -> a printed sheet of paper, sometimes folded, containing information or
 
 malicious -> deliberately intending to cause harm or trouble.
 
+obliterate -> destroy utterly; wipe out.
+
 obliterated -> completely destroyed or wiped out, so that almost nothing remains.
 
 memorandum -> a short official document that communicates information, instructions, or a decision, especially within an organization.
@@ -5038,7 +5044,7 @@ skepticism -> a skeptical attitude; doubt as to the truth of something.
 
 quarter -> group. / source. / people.
 
-alight -> descend from a train, bus, or other form of transport.
+alight -> descend from a train, bus, or other form of transport. / (of a bird) descend from the air and settle.
 
 halved -> divide into two parts of equal or roughly equal size.
 
@@ -5122,6 +5128,8 @@ cargo -> goods carried on a ship, aircraft, or motor vehicle.
 
 salvage -> rescue (a wrecked or disabled ship or its cargo) from loss at sea.
 
+exquisite -> extremely beautiful and delicate.
+
 exquisitely -> in an extremely beautiful and delicate manner.
 
 virtually -> nearly; almost.
@@ -5144,7 +5152,7 @@ dismissive -> feeling or showing that something is unworthy of consideration.
 
 chronological -> (of a record of events) starting with the earliest and following the order in which they occurred.
 
-preserve -> 
+preserve -> maintain (something) in its original or existing state. / continue making an effort despite challenges, with an emphasis on determination.
 
 additive -> a substance added to something in small quantities to improve or preserve it.
 
@@ -5528,6 +5536,8 @@ playwright -> a person who writes plays.
 
 fruitful -> (of a tree, plant, or land) producing much fruit; fertile.
 
+appalled -> extremely shocked or disgusted by something unpleasant.
+
 appalling -> causing shock or dismay; horrific. / very bad; awful.
 
 spear -> a weapon with a pointed tip, typically of steel, and a long shaft, used for thrusting or throwing.
@@ -5561,8 +5571,6 @@ statute -> a written law passed by a legislative body.
 statutory -> required, permitted, or enacted by statute.
 
 offend -> to make someone feel upset or morally uncomfortable.
-
-fidu
 
 offender -> a person who commits an illegal act.
 
@@ -6080,7 +6088,7 @@ stick to one's own expertise -> continue relying on one's own knowledge and expe
 
 run deep -> be strongly rooted in someone's feelings or beliefs.
 
-resounding -> unmistakable; emphatic.
+resounding -> very clear, decisive or impressive, especially when describing a victory or defeat. / unmistakable; emphatic.
 
 fugitive -> a person who has escaped from captivity or is in hiding.
 
@@ -6107,3 +6115,110 @@ objector -> someone who opposes or disagrees with a proposal.
 youngster -> a child, young person, or young animal.
 
 lapse -> a brief or temporary failure of concentration, memory, or judgement.
+
+be fitted with something -> have a particular piece of equipment installed.
+
+disrepair -> a poor condition resulting from neglect or lack of maintenance.
+
+churn -> shake (milk or cream) in a machine in order to produce butter.
+
+regenerate -> improve an area by developing or restoring it, especially economically or socially.
+
+photovoltaic -> relating to technology that converts sunlight directly into electricity.
+
+adapt to the culture of an age -> change to suit the needs and values of a particular period.
+
+a wider cross-section of society - a broader range of people from different social groups.
+
+invasive -> tending to spread very quickly and undesirably or harmfully.
+
+memorialize -> preserve the memory of someone or something, often through a monument or ceremony.
+
+deftly -> in a way that is neatly skillful and quick in movement.
+
+subterfuge -> deceit used in order to achieve one's goal.
+
+seek refuge in -> find safety or protection in a particular place.
+
+relate something in great detail -> describe something thoroughly.
+
+scour an area -> search an area very carefully and thoroughly.
+
+set something in train -> initiate a series of actions or events.
+
+pull off something -> succeed in doing something difficult or surprising.
+
+steer clear of something -> avoid something deliberately.
+
+hit the mark -> be successful or achieve the intended effect.
+
+have a treat in store -> have something enjoyable or special waiting for you.
+
+recount -> tell someone about something; give an account of an event or experience.
+
+the lowest point someone's life -> the most difficult, depressing or unsuccessful period in someone's life.
+
+impoverish -> make (a person or area) poor.
+
+undergrowth -> a dense growth of shrubs and other plants, especially under trees in woodland.
+
+stepping stones -> intermediate places that make reaching a destination easier.
+
+island-hopping -> travelling from one island to another.
+
+turn to something as a means of survival -> start relying on something to stay alive.
+
+evacuate -> remove (someone) from a place of danger to a safer place.
+
+livelihood -> the way someone earns money to support themselves.
+
+hydrologist -> a scientist who studies water and its movement.
+
+buffer -> something that protects against the impact of an external force.
+
+subsidence -> the gradual sinking of the ground's surface.
+
+pulpwood -> wood used to produce paper and similar products.
+
+etiquette -> customary rules of polite behavior.
+
+lingua franca -> a language that is adopted as a common language between speakers whose native languages are different.
+
+be of considerable value -> be very important or useful.
+
+break down organic matter -> decompose material that comes from living organisms.
+
+a practical alternative to something -> another option that can realistically be used.
+
+be inclined to do something -> be likely or willing to do something.
+
+underline the value of something -> emphasize how important something is.
+
+phenology -> the study of cyclic and seasonal natural phenomena, especially in relation to climate and plant and animal life.
+
+amateur -> a person who engages in a pursuit, especially a sport, on an unpaid rather than a professional basis.
+
+marginalization -> treatment of a person, group, or concept as insignificant or peripheral.
+
+work placement -> temporary period of practical work experience, usually as part of a university or school course.
+
+bustle -> move in an energetic and busy manner.
+
+succumb -> fail to resist pressure, temptation, or some other negative force.
+
+motor skills -> abilities that involve controlling body movements.
+
+rodent -> https://en.wikipedia.org/wiki/Rodent
+
+avant-grade -> new and experimental ideas and methods in art, music, or literature.
+
+weathered -> worn by long exposure to the atmosphere; weather-beaten.
+
+nestle -> settle or lie comfortably within or against something.
+
+combustion -> the process of burning something.
+
+
+
+
+
