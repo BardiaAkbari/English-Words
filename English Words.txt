@@ -3777,7 +3777,7 @@ inquiry -> an act of asking for information.
 
 seize -> take hold of suddenly and forcibly.
 
-acclaimed -> publicly praised; celebrated.
+acclaim -> praise enthusiastically and publicly.
 
 seldom -> not often; rarely.
 
@@ -6218,7 +6218,56 @@ nestle -> settle or lie comfortably within or against something.
 
 combustion -> the process of burning something.
 
+stain -> mark or discolor with something that is not easily removed.
 
+demarcate -> set the boundaries or limits of.
 
+hysterical -> deriving from or affected by uncontrolled extreme emotion.
 
+larval -> relating to or denoting the active immature form of an insect.
 
+caterpillar -> the larval stage of a butterfly or moth.
+
+phenology -> the study of the timing of recurring natural events in plants and animals.
+
+emergence -> the process of appearing or becoming visible.
+
+specialize -> to be adapted to or particularly suited to a specific activity or environment.
+
+keep in line with something -> remain consistent with or adjust to something.
+
+pull together data -> collect information from different sources.
+
+give rise to something -> cause something to happen or develop.
+
+vindictive -> having or showing a strong or unreasoning desire for revenge.
+
+prospecting -> the activity of searching for valuable natural resources.
+
+bioactive -> having an effect on living organisms or biological processes.
+
+slurry -> a mixture of liquid and small solid particles.
+
+untapped -> not yet used, explored or taken advantage of.
+
+spin-off -> an additional benefit or development resulting from an original activity.
+
+be mapped in greater detail -> be studied and represented more precisely.
+
+pose a grave threat to something -> present a very serious danger to something.
+
+be off-limits to something -> be prohibited or unavailable for a particular activity.
+
+season -> add salt, herbs, pepper, or other spices to (food).
+
+proctor -> an officer (usually one of two) at certain universities, appointed annually and having mainly disciplinary functions.
+
+motive -> a reason for doing something.
+
+ulterior -> hidden or dishonest, usually referring to an intention or motive.
+
+theorize -> to develop an explanation or theory based on available information.
+
+bereft -> deprived of or lacking (something).
+
+dystopian -> relating to or denoting an imagined state or society where there is great suffering or injustice.
