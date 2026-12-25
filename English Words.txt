@@ -894,7 +894,7 @@ articulate -> capable of speech; not speechless.
 
 emulate -> to try to equal or excel; imitate with effort to equal or surpass
 
-verbose -> characterized by the use of many or too many words; wordy
+verbose -> characterized by the use of many or too many words; wordy.
 
 comprehension -> the action or capability of understanding something.
 
@@ -2266,6 +2266,8 @@ crust -> the tough outer part of a loaf of bread.
 limb -> an arm or leg of a person or four-legged animal, or a bird's wing.
 
 genocide -> the deliberate killing of a large number of people from a particular nation or ethnic group with the aim of destroying that nation or group.
+
+impaired -> weakened or damaged.
 
 intact -> not damaged or impaired in any way; complete.
 
@@ -4001,6 +4003,8 @@ sabotage -> deliberately destroy, damage, or obstruct (something), especially fo
 
 prosecute -> institute legal proceedings against (a person or organization).
 
+effluent -> liquid waste or sewage discharged into a river or the sea.
+
 affluent -> (especially of a group or area) having a great deal of money; wealthy.
 
 adhesive -> able to stick fast to a surface or object; sticky.
@@ -5432,6 +5436,8 @@ unravel -> undo (twisted, knitted, or woven threads).
 
 ravel -> untangle or unravel something.
 
+forage - > to search for food, especially in the wild.
+
 forager -> a person or animal that searches widely for food or provisions.
 
 monstrosity -> something, especially a building, that is very large and is considered unsightly.
@@ -5503,6 +5509,8 @@ nefarious -> (typically of an action or activity) wicked or criminal.
 circuitous -> (of a route or journey) longer than the most direct way.
 
 chronicler -> a person who writes accounts of important or historical events.
+
+ingrained -> deeply established and difficult to change or remove.
 
 entrenched -> (of an attitude, habit, or belief) firmly established and difficult or unlikely to change; ingrained.
 
@@ -5770,9 +5778,11 @@ cellar -> a room below ground level in a house, typically one used for storing w
 
 age-defying -> appearing or remaining unaffected by the usual effects of aging.
 
+ostracize -> exclude from a society or group.
+
 ostracism -> the act of excluding someone from a group or refusing to accept them.
 
-anaesthetic -> a substance that induces insensitivity to pain.
+anesthetic -> a substance that induces insensitivity to pain.
 
 dismal -> very bad, depressing, or disappointing.
 
@@ -6178,6 +6188,8 @@ buffer -> something that protects against the impact of an external force.
 
 subsidence -> the gradual sinking of the ground's surface.
 
+pulp -> a soft, wet, shapeless mass of material.
+
 pulpwood -> wood used to produce paper and similar products.
 
 etiquette -> customary rules of polite behavior.
@@ -6271,3 +6283,105 @@ theorize -> to develop an explanation or theory based on available information.
 bereft -> deprived of or lacking (something).
 
 dystopian -> relating to or denoting an imagined state or society where there is great suffering or injustice.
+
+homogeneous -> consisting of parts all of the same kind.
+
+curated -> (of online content, merchandise, information, etc.) selected, organized, and presented using professional or expert knowledge.
+
+egalitarianism -> the belief that all people should have equal rights and opportunities.
+
+domineer -> assert one's will over another in an arrogant way.
+
+patriarchy -> a social system in which men hold most positions of power and authority.
+
+altruism -> selfless concern for the well-being of others, without care for one's own interests; unselfishness.
+
+have ulterior motives -> have hidden reasons for doing something.
+
+obnoxious -> extremely unpleasant.
+
+palatable -> (of food or drink) pleasant to taste.
+
+strangle -> squeeze or constrict the neck of (a person or animal), especially so as to cause death.
+
+ore -> a naturally occurring solid material from which a metal or valuable mineral can be profitably extracted.
+
+plump -> having a full rounded shape.
+
+chubby -> plump and rounded.
+
+be characterized by something -> have a particular quality or feature.
+
+candid -> truthful and straightforward; frank.
+
+kennel -> a small shelter for a dog.
+
+blizzard -> a severe snowstorm with high winds.
+
+authoritarianism -> the enforcement or advocacy of strict obedience to authority at the expense of personal freedom.
+
+wear and tear -> the gradual damage or deterioration that happens to something through regular use over time.
+
+light-hearted -> amusing and entertaining.
+
+staple food -> basic food that people eat regularly and rely on as an important part of their diet.
+
+flora -> the plants of a particular region, habitat, or geological period.
+
+fauna -> the animals of a particular region, habitat, or geological period.
+
+flora and fauna -> refers to the plant and animal life of a particular area.
+
+contentment -> a state of happiness and satisfaction.
+
+down to earth -> with no illusions or pretensions; practical and realistic.
+
+communal -> shared by all members of a community; for common use.
+
+be confined to somewhere -> be restricted to a particular area.
+
+cling to life -> struggle to remain alive.
+
+offset -> a consideration or amount that diminishes or balances the effect of an opposite one.
+
+cautious optimism -> hopefulness while remaining aware of possible difficulties.
+
+scavenger -> an animal that feeds on dead animals rather than necessarily hunting them.
+
+be critically endangered -> be at an extremely high risk of extinction.
+
+vascular -> relating to the system that transports fluids through a plant or animal.
+
+virulent -> (of a disease or poison) extremely severe or harmful in its effects.
+
+hedgerow -> a row of bushes or small trees forming a boundary between fields. / hedge.
+
+specimen -> an individual animal, plant, piece of a mineral, etc. used as an example of its species or type for scientific study or display.
+
+precarious -> not securely held or in position; dangerously likely to fall or collapse.
+
+seedling -> a young plant that has recently developed from a seed.
+
+horticultural -> relating to the cultivation and management of plants.
+
+shabby -> in poor condition through long use or lack of care.
+
+outbreak -> the sudden or violent start of something unwelcome, such as war, disease, etc.
+
+excrete -> (of a living organism or cell) separate and expel as waste (a substance, especially a product of metabolism).
+
+take hold -> become established or start having a strong effect.
+
+on the face of it -> based on the initial appearance of something.
+
+physiological -> relating to the normal functions and processes of a living organism.
+
+clinical -> relating to the diagnosis or treatment of medical conditions.
+
+contagious -> (of a disease) spread from one person or organism to another, typically by direct contact.
+
+conscientious -> wishing to do one's work or duty well and thoroughly.
+
+be on high alert -> be extremely attentive and ready to respond to danger.
+
+act as an agent of change -> be someone or something that helps bring about change.
