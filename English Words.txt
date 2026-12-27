@@ -1188,6 +1188,8 @@ alumnus -> a graduate or former student of a particular school, college, or univ
 
 offspring -> a person's child or children.
 
+foliage -> plant leaves collectively.
+
 prolific -> (of a plant, animal, or person) producing much fruit or foliage or many offspring.
 
 attire  -> clothes, especially fine or formal ones.
@@ -1271,6 +1273,8 @@ on behalf of -> in the interests of (a person, group, or principle). / as a repr
 deficiency -> a lack or shortage.
 
 alleviate -> make (suffering, deficiency, or a problem) less severe. / to make easier to endure.
+
+distress -> extreme anxiety, sorrow, or pain.
 
 relieve -> to ease or alleviate (pain, distress, anxiety, need, etc.).
 
@@ -1855,8 +1859,6 @@ affirm -> state emphatically or publicly.
 proclaim -> announce officially or publicly.
 
 slammer -> a prison
-
-distress -> extreme anxiety, sorrow, or pain.
 
 misery -> a state or feeling of great physical or mental distress or discomfort.
 
@@ -3489,9 +3491,9 @@ wriggle -> twist and turn with quick writhing movements.
 
 squirm -> wriggle or twist the body from side to side, especially as a result of nervousness or discomfort.
 
-trip -> catch one's foot on something and stumble or fall.
-
 stumble -> trip or momentarily lose one's balance; almost fall.
+
+trip -> catch one's foot on something and stumble or fall.
 
 dazzle -> (of a bright light) blind (a person) temporarily.
 
@@ -4066,8 +4068,6 @@ clam -> https://upload.wikimedia.org/wikipedia/commons/a/ad/Clams_on_Sandy_Hook_
 genital -> relating to the human or animal reproductive organs.
 
 giggle -> laugh lightly in a nervous, affected, or silly manner.
-
-stir -> move a spoon or other implement around in (a liquid or other substance) in order to mix it thoroughly.
 
 conversely -> introducing a statement or idea which reverses one that has just been made or referred to.
 
@@ -6385,3 +6385,70 @@ conscientious -> wishing to do one's work or duty well and thoroughly.
 be on high alert -> be extremely attentive and ready to respond to danger.
 
 act as an agent of change -> be someone or something that helps bring about change.
+
+delicacy -> fineness or intricacy of texture or structure.
+
+finesse -> impressive delicacy and skill.
+
+enliven -> make (something) more entertaining, interesting, or appealing.
+
+rugged -> having a rough, uneven or harsh surface.
+
+jagged -> having rough, sharp and irregular edges.
+
+stay true to one's vision -> remain faithful to one's original ideas or beliefs.
+
+keen powers of observation -> a strong ability to notice and understand details.
+
+ethnography -> the scientific description of the customs of individual peoples and cultures.
+
+spate -> a large number of similar things, especially bad things, happening in quick succession.
+
+pamphlet -> a small booklet or leaflet containing information or arguments about a single subject.
+
+bring the viewer into the picture -> make the viewer feel closely involved in the artwork.
+
+be nestled beneath something -> be situated comfortably in a sheltered location below something.
+
+a wealth of something -> a large amount or variety of something valuable.
+
+bespoke -> made for a particular customer or user.
+
+shoddy -> badly made or done.
+
+bust someone's budget -> to spend more money than someone can afford or more than their planned budget allows.
+
+artisan -> a worker in a skilled trade, especially one that involves making things by hand.
+
+thwart -> prevent (someone) from accomplishing something.
+
+abortive -> failing to produce the intended result.
+
+palpable -> (of a feeling or atmosphere) so intense as to seem almost tangible.
+
+interlude -> an intervening period of time; an interval.
+
+purist -> a person who insists on absolute adherence to traditional rules or structures, especially in language or style.
+
+serendipitously -> by chance, in an unexpected but fortunate or pleasant way.
+
+albeit -> though.
+
+teem -> be full of or swarming with.
+
+din -> a loud, unpleasant, and prolonged noise.
+
+preliminary -> preceding or done in preparation for something fuller or more important.
+
+attenuate -> reduce the force, effect, or value of.
+
+glossy -> shiny and smooth.
+
+manure -> animal dung used for fertilizing land.
+
+see through a problem -> understand what is really happening.
+
+righteous -> morally right or justifiable.
+
+compatriot -> a fellow citizen or national of a country.
+
