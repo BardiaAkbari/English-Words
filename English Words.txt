@@ -3611,7 +3611,7 @@ dendrogram -> a tree diagram, especially one showing taxonomic relationships.
 
 surname -> a hereditary name common to all members of a family, as distinct from a given name / last name.
 
-supplement - > something that completes or enhances something else when added to it.
+supplement -> something that completes or enhances something else when added to it.
 
 supplementary -> completing or enhancing something.
 
@@ -5436,7 +5436,7 @@ unravel -> undo (twisted, knitted, or woven threads).
 
 ravel -> untangle or unravel something.
 
-forage - > to search for food, especially in the wild.
+forage -> to search for food, especially in the wild.
 
 forager -> a person or animal that searches widely for food or provisions.
 
@@ -5475,6 +5475,8 @@ terrain -> a stretch of land, especially with regard to its physical features.
 devoid -> entirely lacking or free from.
 
 prospective -> expected or expecting to be the specified thing in the future.
+
+soak -> make or allow (something) to become thoroughly wet by immersing it in liquid.
 
 torch -> a portable means of illumination such as a piece of wood or cloth soaked in tallow or an oil lamp on a pole, sometimes carried ceremonially. / set fire to.
 
@@ -5555,6 +5557,8 @@ foundry -> a workshop or factory for casting metal.
 tint -> a shade or variety of a color.
 
 craftsman -> a worker skilled in a particular craft.
+
+indispensable -> absolutely necessary.
 
 invaluable -> extremely useful; indispensable.
 
@@ -5808,7 +5812,7 @@ sweat the small stuff -> worry about trivial things.
 
 fidget -> make small movements, especially of the hands and feet, through nervousness or impatience.
 
-kinesthetic - > Related to physical movement and the sense of body position.
+kinesthetic -> Related to physical movement and the sense of body position.
 
 commensurate -> corresponding in size or degree; in proportion.
 
@@ -6452,3 +6456,50 @@ righteous -> morally right or justifiable.
 
 compatriot -> a fellow citizen or national of a country.
 
+pay tribute -> show respect, admiration, or appreciation for someone or something, usually by recognizing their achievements or contributions.
+
+sterile -> lacking warmth, personality or character.
+
+emeritus -> (of the former holder of an office, especially a university professor) having retired but allowed to retain their title as an honor.
+
+throughfare -> a road or path forming a route between two places.
+
+take someone's words at face value -> accept what someone says as true or genuine without questioning it or looking for a hidden meaning.
+
+withhold -> refuse to give (something that is due to or is desired by another).
+
+erode someone's trust -> gradually weaken or destroy the trust that someone has in another person or organization.
+
+exam invigilator -> person responsible for supervising students during an examination to make sure they follow the rules and don't cheat.
+
+bore someone -> make someone feel uninterested or tired because something is dull or repetitive.
+
+burrow -> a hole or tunnel dug by a small animal, especially a rabbit, as a dwelling.
+
+tepid -> (especially of a liquid) only slightly warm; lukewarm.
+
+lukewarm -> showing little enthusiasm. / (of liquid or food that should be hot) only moderately warm; tepid.
+
+rash -> acting or done without careful consideration of the possible consequences; impetuous.
+
+desperation -> a state of despair, typically one which results in rash or extreme behavior.
+
+secure a job -> to successfully obtain or get a job, usually after applying or going through a selection process.
+
+capture market share -> gain a larger proportion of a market.
+
+level playing field -> a situation in which everyone has equal opportunities.
+
+achieve one's full potential -> develop one's abilities as much as possible.
+
+overhear -> hear (someone or something) without meaning to or without the knowledge of the speaker.
+
+warrant -> a document issued by a legal or government official authorizing the police or another body to make an arrest, search premises, or carry out some other action relating to the administration of justice.
+
+fusion -> the process or result of joining two or more things together to form a single entity.
+
+refreshment -> a light snack or drink.
+
+rod -> a thin straight bar, especially of wood or metal.
+
+compulsive -> resulting from or relating to an irresistible urge, especially one that is against one's conscious wishes.
